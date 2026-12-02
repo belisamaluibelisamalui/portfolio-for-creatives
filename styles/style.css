@@ -111,7 +111,7 @@
   --color-accent-secondary: #292a45;
   --color-overlay-primary: rgba(82, 0, 255, 0.5);
   --color-highlight: #f1efff;
-  --color-button: #ffffff;
+  --color-button: #f1efff;
   --color-fallback: #292a45; /* Fallback color for glitch effect on 404 page */
   /* Backgrounds */
   --color-bg: #f1efff;
@@ -533,6 +533,11 @@ sup {
   text-wrap: balance; /* Prevents awkward line breaks (like elegant typography) */
   margin-inline: auto; /* Horizontally centers the text in its container */
 }
+
+.about-type-color {
+  color: #f1efff;
+}
+
 
 /* Large project title — appears on individual project pages */
 .project-title {
