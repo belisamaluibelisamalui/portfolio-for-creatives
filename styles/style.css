@@ -116,7 +116,7 @@
   /* Backgrounds */
   --color-bg: #f1efff;
   --color-bg-about: #f1efff;
-  --color-bg-footer: #f1efff;
+  --color-bg-footer: #ffffff;
   /* --color-bg-holding-page: rgba(82, 0, 255, 0.6); */
   /* Headings */
   --h1-color: #f1efff;
@@ -353,6 +353,10 @@ svg {
   padding: var(--padding-small); /* smaller, mobile-safe default */
 }
 
+.bottom-margin {
+  margin-bottom: var(--padding-large);
+}
+
 /* ----------------------------- */
 /* 🧩 Flex Gap Utilities (Mobile First) */
 /* ----------------------------- */
@@ -537,7 +541,6 @@ sup {
 .about-type-color {
   color: #f1efff;
 }
-
 
 /* Large project title — appears on individual project pages */
 .project-title {
@@ -1635,6 +1638,7 @@ to keep your styles reusable and consistent.
   /* ------------------------------- */
 
   .footer-global {
+    margin-top: var(--padding-jumbo);
     padding-top: var(--padding-jumbo);
     padding-right: var(--padding-jumbo);
     padding-bottom: 0;
