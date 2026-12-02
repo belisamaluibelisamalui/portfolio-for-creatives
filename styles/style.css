@@ -572,6 +572,7 @@ sup {
 }
 .highlight-primary:hover {
   font-style: italic;
+  cursor: crosshair;
 }
 
 .highlight-gradient {
