@@ -65,9 +65,9 @@
       <main class="project-full-width">
         <figure class="project-image">
           <img
-            src="assets/jamz/bellui-jamz-three-jars.jpg"
+            src="assets/jamz/three-jam-jars-with-logo.jpg"
             width="1900"
-            height="1267"
+            height="1030"
             loading="lazy"
             alt="Set of 3 unique jam jars with illustrated labels and playful typography"
           />
@@ -190,10 +190,10 @@
 
     <ul class="footer-global">
       <li class="footer-tagline">
-        <h2>Let's Make Something Wonderful!</h2>
+        <h2>The best ideas often start with a conversation!</h2>
         <p>
-          Every great idea starts somewhere. Let's chat and see where a little
-          curiosity takes us.
+          Whether you have a project in mind, want to collaborate, or simply
+          feel like saying hello, I'd loveto hear from you.
         </p>
       </li>
 
@@ -229,10 +229,15 @@
       <li class="footer-full-width">
         <p><a href="#top">Back to the top</a></p>
         <p class="footer-fineprint">
-          &copy; <span id="copyright-years">2025-2026</span>. Hand crafted with
+          &copy; <span id="copyright-years">2025-</span>. Hand crafted with
           <span class="heart">❤</span>
           by Bel Lui.
         </p>
+
+        <script>
+          document.getElementById("copyright-years").textContent +=
+            new Date().getFullYear();
+        </script>
       </li>
     </ul>
 

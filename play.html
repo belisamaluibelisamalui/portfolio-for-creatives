@@ -244,58 +244,21 @@
         </ul>
       </section>
     </main>
-    <ul class="footer-global">
-      <li class="footer-tagline">
-        <h2>Let's Make Something Wonderful!</h2>
-        <p>
-          Every great idea starts somewhere. Let's chat and see where a little
-          curiosity takes us.
-        </p>
-      </li>
 
-      <li class="footer-contact-social">
-        <h2>Contact & Social</h2>
-        <ul class="footer-socials-list">
-          <li class="footer-item">
-            <a href="https://www.instagram.com/designed.by.bel/">
-              <i class="fa-brands fa-instagram fa-xl"></i>
-            </a>
-          </li>
+    <script>
+      myID = document.getElementById("myID");
 
-          <li class="footer-item">
-            <a href="https://www.linkedin.com/in/bel-lui-0aa6a41b7/">
-              <i class="fa-brands fa-linkedin fa-xl"></i>
-            </a>
-          </li>
+      var myScrollFunc = function () {
+        var y = window.scrollY;
+        if (y >= 800) {
+          myID.className = "bottomMenu show";
+        } else {
+          myID.className = "bottomMenu hide";
+        }
+      };
 
-          <li class="footer-item">
-            <a href="https://www.behance.net/bel_lui">
-              <i class="fa-brands fa-behance fa-xl"></i>
-            </a>
-          </li>
-
-          <li class="footer-item">
-            <a href="mailto:belluidesign@gmail.com">
-              <i class="fa-regular fa-envelope fa-xl"></i>
-            </a>
-          </li>
-        </ul>
-      </li>
-
-      <li class="footer-full-width">
-        <p><a href="#top">Back to the top</a></p>
-        <p class="footer-fineprint">
-          &copy; <span id="copyright-years">2025-</span>. Hand crafted with
-          <span class="heart">❤</span>
-          by Bel Lui.
-        </p>
-
-        <script>
-          document.getElementById("copyright-years").textContent +=
-            new Date().getFullYear();
-        </script>
-      </li>
-    </ul>
+      window.addEventListener("scroll", myScrollFunc);
+    </script>
     <script src="./lightbox2/dist/js/lightbox-plus-jquery.min.js"></script>
   </body>
 </html>
