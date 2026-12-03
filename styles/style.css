@@ -719,8 +719,9 @@ a.button:hover {
 .hero-header {
   min-height: 6rem; /* Space reserved for logo + nav */
 }
+/* Mobile size */
 .hero-headline {
-  font-size: 3.5rem;
+  font-size: 2.5rem;
 }
 .hero-illustration {
   margin: 0 auto;
@@ -1467,6 +1468,10 @@ to keep your styles reusable and consistent.
 
   h3 {
     font-size: 1.625rem;
+  }
+  /* Adjust the hero headline size for larger screens */
+  .hero-headline {
+    font-size: 3.5rem;
   }
 
   .h1-full-width,
