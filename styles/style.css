@@ -354,7 +354,7 @@ svg {
 }
 
 .bottom-margin {
-  margin-bottom: var(--padding-large);
+  margin-bottom: var(--padding-small);
 }
 
 /* ----------------------------- */
@@ -547,7 +547,6 @@ sup {
   font-size: 3.625rem;
   font-family: var(--font-family-project-title);
   color: var(--color-text-project-title);
-  margin-bottom: 1rem;
 }
 
 /* Project description text — pairs with the project title */
@@ -1216,7 +1215,7 @@ a.button:hover {
   background: var(--color-bg-project-description);
   padding: var(--padding-small);
   width: 100%;
-  margin-bottom: 1rem; /* Space below the description */
+  margin-bottom: 0.5rem; /* Space below the description */
 }
 
 /* Column styles for two-column and four-column layouts (mobile-first) */
