@@ -223,6 +223,10 @@ html {
   box-sizing: inherit; /* Inherits the border-box setting from the html tag */
 }
 
+h2 {
+  margin-top: 2rem;
+}
+
 body {
   font-family: var(--font-family-body);
   color: var(--color-text-primary);
@@ -231,7 +235,9 @@ body {
   flex-direction: column;
   min-height: 100vh;
 }
-
+a.button {
+  margin-bottom: 4rem;
+}
 /* ------------------------------- */
 /* 🖍️ Text Highlight Styles */
 /* This changes the background color when you highlight text (like when you click and drag to select it) */
