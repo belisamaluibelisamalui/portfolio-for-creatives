@@ -722,7 +722,8 @@ a.button:hover {
   flex-direction: column;
 }
 .hero-header {
-  min-height: 6rem; /* Space reserved for logo + nav */
+  min-height: 10vh; /* Space reserved for logo + nav */
+  background: rgba(255, 255, 255, 0.7);
 }
 /* Mobile size */
 .hero-headline {
@@ -762,11 +763,15 @@ a.button:hover {
   display: flex;
   flex-direction: column;
   flex: 1;
-  gap: 3rem;
   align-items: center;
   justify-content: center;
   padding: var(--padding-small);
   text-align: center; /* Keeps text centered */
+}
+.hero-headline-inner-wrapper {
+  background: rgba(255, 255, 255, 0.6);
+  padding: var(--padding-medium);
+  border-radius: var(--radius-lg);
 }
 
 .hero-icon {
@@ -818,7 +823,7 @@ a.button:hover {
 
 .full-width-headline-wrapper {
   width: 100%;
-  min-height: 60vh; /* Ensures the headline takes up a good portion of the screen */
+  min-height: 90vh; /* Ensures the headline takes up a good portion of the screen */
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -860,6 +865,7 @@ a.button:hover {
 /* Work wrapper (takes up available space) */
 .main-work-section {
   flex: 1;
+  margin-bottom: var(--padding-jumbo);
 }
 
 /* Padding around work grid and project page */
@@ -1365,6 +1371,14 @@ a.button:hover {
 
 /* A great 404 page is a chance to leave a memorable impression when visitors land on a page that doesn't exist. Consider customizing this page to be more engaging, humorous, or on-brand with your site. Check out error.css for the gradient and glitch effect. */
 
+.error-page-illustration {
+  background-color: rgba(255, 255, 255, 0.7);
+  background: url(../assets/404-page/bellui-flower-garden.jpg);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-size: 100%;
+}
 .error-headline-wrapper {
   width: 85%;
   display: flex;
@@ -1649,7 +1663,6 @@ to keep your styles reusable and consistent.
   /* ------------------------------- */
 
   .footer-global {
-    margin-top: var(--padding-jumbo);
     padding-top: var(--padding-jumbo);
     padding-right: var(--padding-jumbo);
     padding-bottom: 0;
